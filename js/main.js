@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded',()=>{
       e.preventDefault();
       const data=new FormData(form);
       const msg=`Enquiry from ${data.get('name')}\nCompany: ${data.get('company')}\nPhone: ${data.get('phone')}\nEmail: ${data.get('email')}\nProduct: ${data.get('product')}\nQuantity: ${data.get('quantity')}\nMessage: ${data.get('message')}`;
-      const wa=document.getElementById('waNumber')?.value||'919999999999';
+      const wa=document.getElementById('waNumber')?.value||'919330871155';
       window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`,'_blank');
       alert('Thank you! Your enquiry has been prepared. Please send the WhatsApp message or email us.');
       form.reset();
